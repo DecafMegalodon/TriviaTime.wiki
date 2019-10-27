@@ -1,0 +1,1 @@
+We're setting the standard for IRC trivia. With our vibrant community, we created our own trivia bot from scratch, and are continually improving and adding to our question database. There's no other IRC channel like us. If you haven't yet, come visit us in #trivialand on the freenode IRC network, we'd love to meet you!
